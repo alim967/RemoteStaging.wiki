@@ -1,4 +1,4 @@
-Welcome to the RemoteStaging wiki!
+Hello & Welcome to the RemoteStaging wiki!
 ## Week One:
 * Monday:
 
