@@ -1,9 +1,10 @@
 # Meeting Schedules on Zoom:
 * Daily StandUp: 10-10:30 (EST)
-* Daily Quiz and code challenges 10:30 (EST) to Noon
-* Weekly Spring Form Due every Monday
 * Bridging the Gap every Monday at 3 PM EST
 * Every Tuesday 3 PM EST - Kahoot Tournament
 * Every Tuesday 4:00 EST - Hot Seat Interview Exercise
 * Every Wednesday 1:30-3 PM EST - Hot Seat Interview Exercise
 * Every Friday 10 AM EST - Topic of the Week Presentation
+### Weekly activities:
+* Daily Quiz and code challenges 10:30 (EST) to Noon
+* Weekly Spring Form Due every Monday
