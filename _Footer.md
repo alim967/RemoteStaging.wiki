@@ -7,4 +7,4 @@
 * Every Friday 10 AM EST - Topic of the Week Presentation
 ### Weekly activities:
 * Daily Quiz and code challenges 10:30 (EST) to Noon
-* Weekly Spring Form Due every Monday
+* Weekly Sprint Form Due every Monday
