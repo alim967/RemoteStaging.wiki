@@ -1,5 +1,5 @@
 # Meeting Schedules on Zoom:
-* Daily StandUp: 10-10:30 (EST)
+* Daily StandUp: 10-10:30 (EST) Except Friday
 * Bridging the Gap every Monday at 3 PM EST
 * Every Tuesday 3 PM EST - Kahoot Tournament
 * Every Tuesday 4:00 EST - Hot Seat Interview Exercise
