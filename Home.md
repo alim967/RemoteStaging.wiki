@@ -20,6 +20,13 @@ Hello & Welcome to the RemoteStaging wiki!
 * Thursday: Algorithms and data structures 
 * Friday: Algorithms and data structures
 
+## Week Four (Apr 18 - Apr 22):
+* Monday:Spring framework, spring boot
+* Tuesday: Java collection API
+* Wednesday: Java Collection API
+* Thursday: Selenium Testing
+* Friday:Cucumber 
+
 ## Week  (Apr 4 - Apr 8):
 * Monday:
 * Tuesday:
