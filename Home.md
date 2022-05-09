@@ -21,13 +21,25 @@ Hello & Welcome to the RemoteStaging wiki!
 * Friday: Algorithms and data structures
 
 ## Week Four (Apr 18 - Apr 22):
-* Monday:Spring framework, spring boot
-* Tuesday: Java collection API
-* Wednesday: Java Collection API
-* Thursday: Selenium Testing
-* Friday:Cucumber 
+* Completed Primer for the Automation Testing.
 
-## Week  (Apr 4 - Apr 8):
+## Week Five (May 2 - May 6):
+* Completed Primer for the Automation Testing.
+
+## Week Six (May 9- May 13):
+* Monday: Reviewing and Practicing the BDD framework Cucumber.
+* Tuesday:
+* Wednesday:
+* Thursday:
+* Friday:
+## Week Seven (May 9- May 13):
+* Monday:
+* Tuesday:
+* Wednesday:
+* Thursday:
+* Friday:
+
+## Week  (May 9- May 13):
 * Monday:
 * Tuesday:
 * Wednesday:
