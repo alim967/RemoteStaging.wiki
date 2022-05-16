@@ -28,12 +28,13 @@ Hello & Welcome to the RemoteStaging wiki!
 
 ## Week Six (May 9- May 13):
 * Monday: Reviewing and Practicing the BDD framework Cucumber.
-* Tuesday:
-* Wednesday:
-* Thursday:
-* Friday:
-## Week Seven (May 9- May 13):
-* Monday:
+* Tuesday:Learn and practice the Grid for the cross browser and cross platform web automation. 
+* Wednesday: Practice various Locators using on selenium
+* Thursday: Review and practice the Actions, Robot class on Selenium
+* Friday: Review and practice the TestNG framework.
+
+## Week Seven (May 16- May 20):
+* Monday: Continue learning, reviewing and practicing the various topics for the browser automation framework Selenium.
 * Tuesday:
 * Wednesday:
 * Thursday:
@@ -46,3 +47,9 @@ Hello & Welcome to the RemoteStaging wiki!
 * Thursday:
 * Friday:
 
+## Week  (May 9- May 13):
+* Monday:
+* Tuesday:
+* Wednesday:
+* Thursday:
+* Friday:
